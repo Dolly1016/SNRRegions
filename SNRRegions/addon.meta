@@ -1,0 +1,11 @@
+{
+	"Id" : "SNRRegions",
+	"Name" : "SuperNewRoles Regions",
+	"Author" : "Dolly",
+	"Description" : "SuperNewRolesの公式カスタムサーバー(Tokyo (JP) / USEast)をリージョン一覧に追加します。",
+	"Version" : "1.0",
+	"Build" : 0,
+	"Dependency" : [
+	],
+	"Hidden" : False
+}

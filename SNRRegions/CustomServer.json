@@ -1,0 +1,12 @@
+[
+  {
+    "DisplayName" : "<align=center><line-height=55%><size=65%><color=#ffa500>Super</color><color=#ff0000>New</color><color=#00ff00>Roles</color></size><br><size=50%>Tokyo (JP)</size></line-height></align>",
+    "Ip" : "cs.supernewroles.com",
+    "Port" : 443
+  },
+  {
+    "DisplayName" : "<align=center><line-height=55%><size=65%><color=#ffa500>Super</color><color=#ff0000>New</color><color=#00ff00>Roles</color></size><br><size=50%>USEast</size></line-height></align>",
+    "Ip" : "cs-useast.supernewroles.com",
+    "Port" : 443
+  }
+]
